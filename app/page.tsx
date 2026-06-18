@@ -8,7 +8,7 @@ export default function Page() {
   const [width, setWidth] = useState(16)
   const [height, setHeight] = useState(16)
   const [pixelColor, setPixelColor] = useState("#d95000")
-  const [backgroundColor, setBackgroundColor] = useState("#000000")
+  const [backgroundColor, setBackgroundColor] = useState("#0a0a0a")
   const [pixelBorder, setPixelBorder] = useState(true)
   const [pixels, setPixels] = useState<(string | null)[][]>(
     Array(height)
@@ -68,7 +68,7 @@ export default function Page() {
   }, [height, width])
 
   return (
-    <div className="min-h-svh bg-gray-50 p-6 dark:bg-gray-950">
+    <div className="min-h-svh bg-background p-6 dark:bg-background">
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="mb-8">
@@ -79,7 +79,7 @@ export default function Page() {
         {/* Main Layout */}
         <div className="flex flex-col gap-6 lg:flex-row">
           {/* Canvas */}
-          <div className="flex flex-1 flex-col items-center justify-center rounded-lg border-2 border-dashed border-gray-300 bg-white p-8 dark:border-gray-700 dark:bg-gray-900">
+          <div className="flex flex-1 flex-col items-center justify-center rounded-lg border-2 border-dashed border bg-card p-8 dark:border dark:bg-card">
             <PixelGrid
               width={width}
               height={height}

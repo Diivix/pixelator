@@ -28,7 +28,7 @@ export function GridControls({
   onReset,
 }: GridControlsProps) {
   return (
-    <div className="flex flex-col gap-6 rounded-lg border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-700 dark:bg-gray-900">
+    <div className="flex flex-col gap-6 rounded-lg border bg-card bg-white p-6 shadow-sm dark:border dark:bg-card">
       <div>
         <h2 className="mb-4 text-lg font-semibold text-gray-900 dark:text-white">
           Controls
@@ -105,7 +105,7 @@ export function GridControls({
             onChange={(e) =>
               onWidthChange(Math.max(8, Math.min(64, Number(e.target.value))))
             }
-            className="w-20 rounded border border-gray-300 bg-white px-2 py-1 text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="w-20 rounded border bg-border bg-white px-2 py-1 text-gray-900 dark:border dark:bg-card dark:text-white"
           />
           <span className="text-sm text-gray-600 dark:text-gray-400">
             pixels
@@ -128,7 +128,7 @@ export function GridControls({
             onChange={(e) =>
               onHeightChange(Math.max(8, Math.min(64, Number(e.target.value))))
             }
-            className="w-20 rounded border border-gray-300 bg-white px-2 py-1 text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="w-20 rounded border bg-border bg-white px-2 py-1 text-gray-900 dark:border dark:bg-card dark:text-white"
           />
           <span className="text-sm text-gray-600 dark:text-gray-400">
             pixels
